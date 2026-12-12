@@ -1,5 +1,9 @@
 # RSAT - Remote Server Administration Tools
 
+Download latest version from Releases:       
+https://github.com/rsatyn/RSAT/releases/tag/v1809
+
+---
 
 Remote Server Administration Tools (`RSAT`) is the official Microsoft management console (`MMC`) and PowerShell administration suite for managing Windows Server (2016, 2019, 2022, 2025) roles and features directly from a Windows 10 or Windows 11 workstation. Built for Active Directory engineers, domain administrators, and infrastructure architects, RSAT eliminates the need to RDP into domain controllers for routine identity, Group Policy, DNS, DHCP, and virtualization tasks.
 
@@ -90,8 +94,8 @@ Set-ItemProperty -Path RegPath -Name UseWUServer -Value OldVal
 Restart-Service wuauserv
 ```
 
-**Can RSAT be installed on Windows 10 / Windows 11 Home editions?**
-No. Microsoft restricts RSAT Features on Demand exclusively to **Windows 10 / 11 Pro, Enterprise, and Education** editions.
+**Can RSAT be installed on Windows 10 or Windows 11 Home?**
+No. Microsoft officially supports RSAT (Remote Server Administration Tools) only on Windows 10 and Windows 11 Pro, Enterprise, and Education editions. Home editions are not supported.
 
 **How do I run Active Directory Users and Computers (`dsa.msc`) as a separate Domain Admin account?**
 Hold `Shift` + right-click the shortcut (or run via CLI) using `runas /netonly`:
