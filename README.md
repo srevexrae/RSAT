@@ -1,11 +1,8 @@
-# RSAT — Remote Server Administration Tools for Windows 10 & Windows 11
+# RSAT - Remote Server Administration Tools
 
 
-**Remote Server Administration Tools (`RSAT`)** is the official **Microsoft management console (`MMC`) and PowerShell administration suite** for managing **Windows Server (2016, 2019, 2022, 2025)** roles and features directly from a **Windows 10 or Windows 11** workstation. Built for Active Directory engineers, domain administrators, and infrastructure architects, RSAT eliminates the need to RDP into domain controllers for routine identity, Group Policy, DNS, DHCP, and virtualization tasks.
+Remote Server Administration Tools (`RSAT`) is the official Microsoft management console (`MMC`) and PowerShell administration suite for managing Windows Server (2016, 2019, 2022, 2025) roles and features directly from a Windows 10 or Windows 11 workstation. Built for Active Directory engineers, domain administrators, and infrastructure architects, RSAT eliminates the need to RDP into domain controllers for routine identity, Group Policy, DNS, DHCP, and virtualization tasks.
 
-[Architecture](#remote-management-architecture) • [Included Modules](#core-rsat-consoles--powershell-modules) • [PowerShell Installation](#online-installation-powershell-fod) • [Offline Deployment](#offline-installation-dism--wsus-bypass) • [Troubleshooting & FAQ](#troubleshooting--faq)
-
----
 
 ### Remote Management Architecture
 
